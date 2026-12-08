@@ -1,0 +1,24 @@
+{
+  "name": "tokenclamp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clamp the tokens, not the thinking.",
+  "license": "MIT",
+  "homepage": "https://github.com/berkebirinci12-a11y/tokenclamp",
+  "repository": "github:berkebirinci12-a11y/tokenclamp",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "tokenclamp": "install.mjs"
+  },
+  "files": [
+    "install.mjs",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/run.mjs"
+  }
+}

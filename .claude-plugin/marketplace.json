@@ -1,0 +1,16 @@
+{
+  "name": "tokenclamp",
+  "description": "Clamp the tokens, not the thinking.",
+  "owner": {
+    "name": "berkebirinci12-a11y",
+    "url": "https://github.com/berkebirinci12-a11y"
+  },
+  "plugins": [
+    {
+      "name": "tokenclamp",
+      "source": "./",
+      "description": "Always-on frugal mode for coding agents: fewer requests, very short answers, and build, test and install logs cut down to the errors.",
+      "category": "productivity"
+    }
+  ]
+}

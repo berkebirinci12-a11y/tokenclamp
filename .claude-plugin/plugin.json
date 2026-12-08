@@ -1,0 +1,23 @@
+{
+  "name": "tokenclamp",
+  "displayName": "tokenclamp",
+  "version": "1.0.0",
+  "description": "Always-on frugal mode for coding agents: fewer requests, very short answers, and build, test and install logs cut down to the errors.",
+  "author": {
+    "name": "berkebirinci12-a11y",
+    "url": "https://github.com/berkebirinci12-a11y"
+  },
+  "homepage": "https://github.com/berkebirinci12-a11y/tokenclamp",
+  "repository": "https://github.com/berkebirinci12-a11y/tokenclamp",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "tokens",
+    "token-optimization",
+    "cost",
+    "usage-limits",
+    "context",
+    "hooks",
+    "skill"
+  ]
+}

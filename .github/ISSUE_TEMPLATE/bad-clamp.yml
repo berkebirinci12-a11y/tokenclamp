@@ -1,0 +1,25 @@
+name: Bad clamp
+description: The clamp hid something useful, or kept too much noise
+labels: [bug]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: npx vitest run
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Output sample
+      description: A part of the original output. Remove secrets, tokens and private paths first.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have been kept or removed?
+    validations:
+      required: true
