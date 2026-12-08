@@ -13,4 +13,4 @@ First release.
 - `/tokenclamp:commit`, `/tokenclamp:review` and `/tokenclamp:compress`. Only you can start them.
 - One-command installer: `npx github:berkebirinci12-a11y/tokenclamp`, with `--uninstall`.
 - Skill archive with a signed build record, for upload in the Claude app.
-- Reproducible [log benchmark](BENCHMARK.md) and [agent test](bench/live/README.md).
+- Reproducible [log benchmark](https://github.com/berkebirinci12-a11y/tokenclamp/blob/main/BENCHMARK.md) and [agent test](https://github.com/berkebirinci12-a11y/tokenclamp/blob/main/bench/live/README.md).
